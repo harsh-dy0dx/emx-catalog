@@ -69,7 +69,8 @@ export default function ContactInfo() {
         </div>
       </div>
       
-      {/* Official Footer */}
+      
+{/* Official Footer */}
 <footer className="border-t border-[#0284C7]/15 bg-white/50 backdrop-blur-md py-6 mt-10 w-full px-6 relative z-20">
   <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-xs md:text-sm text-slate-500 font-medium">
 
@@ -86,19 +87,17 @@ export default function ContactInfo() {
       <span className="hidden md:inline text-slate-300">|</span>
 
       <span>
-        Developed by{"Harshvardhan Bhardwaj"}
+        Developed by{" "}
         <a
           href="https://harshvb.netlify.app/"
           target="_blank"
           rel="noopener noreferrer"
           className="text-[#0284C7] hover:text-sky-700 hover:underline transition-colors font-semibold"
         >
-          Your Name
+          Harshvardhan Bhardwaj
         </a>
       </span>
     </div>
 
   </div>
 </footer>
-  )
-}
