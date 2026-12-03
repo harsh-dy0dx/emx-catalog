@@ -70,16 +70,35 @@ export default function ContactInfo() {
       </div>
       
       {/* Official Footer */}
-      <footer className="border-t border-[#0284C7]/15 bg-white/50 backdrop-blur-md py-6 mt-10 w-full px-6 relative z-20">
-        <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-xs md:text-sm text-slate-500 font-medium">
-          <div className="flex items-center gap-2">
-            <MapPin className="w-4 h-4 text-[#0284C7]" /> 
-            <span>Automotive Air Conditioner's Mall Since 1986</span>
-          </div>
-          <div>&copy; {new Date().getFullYear()} EMX Motor Necessities LLP. All rights reserved.</div>
-          <div>&copy; {new Date().getFullYear()} EMX Motor Necessities LLP. All rights reserved.</div>
-        </div>
-      </footer>
-    </section>
+<footer className="border-t border-[#0284C7]/15 bg-white/50 backdrop-blur-md py-6 mt-10 w-full px-6 relative z-20">
+  <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-xs md:text-sm text-slate-500 font-medium">
+
+    <div className="flex items-center gap-2">
+      <MapPin className="w-4 h-4 text-[#0284C7]" />
+      <span>Automotive Air Conditioner's Mall Since 1986</span>
+    </div>
+
+    <div className="flex flex-col md:flex-row items-center gap-2 md:gap-4">
+      <span>
+        © {new Date().getFullYear()} EMX Motor Necessities LLP. All rights reserved.
+      </span>
+
+      <span className="hidden md:inline text-slate-300">|</span>
+
+      <span>
+        Developed by{"Harshvardhan Bhardwaj"}
+        <a
+          href="https://harshvb.netlify.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-[#0284C7] hover:text-sky-700 hover:underline transition-colors font-semibold"
+        >
+          Your Name
+        </a>
+      </span>
+    </div>
+
+  </div>
+</footer>
   )
 }
