@@ -77,6 +77,7 @@ export default function ContactInfo() {
             <span>Automotive Air Conditioner's Mall Since 1986</span>
           </div>
           <div>&copy; {new Date().getFullYear()} EMX Motor Necessities LLP. All rights reserved.</div>
+          <div>&copy; {new Date().getFullYear()} EMX Motor Necessities LLP. All rights reserved.</div>
         </div>
       </footer>
     </section>
