@@ -94,6 +94,22 @@ export const BRANDS: Brand[] = [
       "Japanese AC compressor specialist (Sanden Corporation). Precision-engineered compressors, condensers, evaporators, and thermal components for global passenger and commercial vehicles.",
     origin: "Sanden Corporation · Japan",
   },
+  {
+    slug: "valeo",
+    name: "Valeo",
+    logo: "/brands/valeo.png",
+    tagline:
+      "French automotive supplier (Valeo Group). OE-grade compressors, condensers, evaporators, blower motors, receiver driers, and thermal management systems for global passenger vehicles.",
+    origin: "Valeo Group · France",
+  },
+  {
+    slug: "tcci",
+    name: "TCCI",
+    logo: "/brands/tcci.png",
+    tagline:
+      "TCCI Manufacturing compressors and thermal components. Reciprocating and scroll compressors for passenger and commercial vehicle air-conditioning systems.",
+    origin: "TCCI Manufacturing · USA",
+  },
 ];
 
 /** Map slug → brand */
