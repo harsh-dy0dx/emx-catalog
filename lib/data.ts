@@ -6,6 +6,8 @@ import { ESTRA_PARTS } from "./brands/estra";
 import { HYUNDAI_PARTS } from "./brands/hyundai";
 import { MOTHERSON_PARTS } from "./brands/motherson";
 import { SANDEN_PARTS } from "./brands/sanden";
+import { VALEO_PARTS } from "./brands/valeo";
+import { TCCI_PARTS } from "./brands/tcci";
 
 export type PartCategory =
   | "AC Kit"
@@ -40,7 +42,9 @@ export type BrandName =
   | "Mahle Behr"
   | "Motherson"
   | "Sanden"
-  | "Subros";
+  | "Subros"
+  | "TCCI"
+  | "Valeo";
 
 
 export interface Part {
@@ -1038,6 +1042,8 @@ export const CATALOG_PARTS: Part[] = [
   ...HYUNDAI_PARTS,
   ...MOTHERSON_PARTS,
   ...SANDEN_PARTS,
+  ...VALEO_PARTS,
+  ...TCCI_PARTS,
 ];
 
 export const CATEGORIES: PartCategory[] = [
@@ -1076,4 +1082,6 @@ export const BRANDS_WITH_PARTS: BrandName[] = [
   "Motherson",
   "Sanden",
   "Subros",
+  "TCCI",
+  "Valeo",
 ];
