@@ -27,7 +27,7 @@ export default function ContactInfo() {
                 </div>
                 <div>
                   <p className="text-[10px] md:text-xs text-slate-500 font-bold uppercase tracking-wider mb-0.5 md:mb-1">Owner</p>
-                  <p className="text-base md:text-lg font-bold text-slate-900">Sandeep Arora</p>
+                  <p className="text-base md:text-lg font-bold text-slate-900">Mr. Sandeep Arora</p>
                 </div>
               </div>
               
