@@ -99,5 +99,9 @@ export default function ContactInfo() {
       </span>
     </div>
 
-  </div>
+   </div>
 </footer>
+
+    </section>
+  );
+}
