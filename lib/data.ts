@@ -8,6 +8,8 @@ import { MOTHERSON_PARTS } from "./brands/motherson";
 import { SANDEN_PARTS } from "./brands/sanden";
 import { VALEO_PARTS } from "./brands/valeo";
 import { TCCI_PARTS } from "./brands/tcci";
+import { MGP_PARTS } from "./brands/mgp";
+import { TACO_PARTS } from "./brands/taco";
 
 export type PartCategory =
   | "AC Kit"
@@ -44,7 +46,9 @@ export type BrandName =
   | "Sanden"
   | "Subros"
   | "TCCI"
-  | "Valeo";
+  | "Valeo"
+  | "MGP"
+  | "TACO";
 
 
 export interface Part {
@@ -1044,6 +1048,8 @@ export const CATALOG_PARTS: Part[] = [
   ...SANDEN_PARTS,
   ...VALEO_PARTS,
   ...TCCI_PARTS,
+  ...MGP_PARTS,
+  ...TACO_PARTS,
 ];
 
 export const CATEGORIES: PartCategory[] = [
@@ -1084,4 +1090,6 @@ export const BRANDS_WITH_PARTS: BrandName[] = [
   "Subros",
   "TCCI",
   "Valeo",
+  "MGP",
+  "TACO",
 ];
