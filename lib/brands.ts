@@ -110,6 +110,20 @@ export const BRANDS: Brand[] = [
       "TCCI Manufacturing compressors and thermal components. Reciprocating and scroll compressors for passenger and commercial vehicle air-conditioning systems.",
     origin: "TCCI Manufacturing · USA",
   },
+  {
+  slug: "mgp",
+  name: "MGP",
+  logo: "/brands/mgp.png",
+  tagline: "Maruti Genuine Parts supplier. OEM-grade compressors, evaporators, heaters, expansion valves, and blower motors for Maruti Suzuki passenger vehicles.",
+  origin: "MGP · India",
+},
+{
+  slug: "taco",
+  name: "TACO",
+  logo: "/brands/taco.png",
+  tagline: "Automotive AC components supplier. Compressors, evaporators, condensers, expansion valves, clutch assemblies, and control valves for multiple passenger and commercial vehicle platforms.",
+  origin: "TACO · India",
+},
 ];
 
 /** Map slug → brand */
