@@ -159,6 +159,48 @@ export const BRANDS: Brand[] = [
   tagline: "Condensers and evaporators for Asian, European, and global passenger vehicles.",
   origin: "Paco · India",
 },
+{
+  slug: "ford",
+  name: "Ford",
+  logo: "/brands/ford.png",
+  tagline: "Ford Motor Company genuine and OE-equivalent parts. Compressors, condensers, evaporators, and radiator fan assemblies for Figo, Fiesta, and EcoSport.",
+  origin: "Ford Motor Company · USA",
+},
+{
+  slug: "gm",
+  name: "GM",
+  logo: "/brands/gm.png",
+  tagline: "General Motors OE-equivalent parts. Compressors, condensers, and evaporators for Chevrolet Spark, Beat, Sail, Enjoy, and Tavera.",
+  origin: "General Motors · USA",
+},
+{
+  slug: "honda",
+  name: "Honda",
+  logo: "/brands/honda.png",
+  tagline: "Honda genuine and OE-equivalent parts. Compressors and evaporators for Amaze, Jazz, BR-V, and Mobilio.",
+  origin: "Honda Motor Co. · Japan",
+},
+{
+  slug: "nissan",
+  name: "Nissan",
+  logo: "/brands/nissan.png",
+  tagline: "Nissan OE-equivalent parts. Compressors, evaporators, blower motors, and radiators for Datsun Go, Pulse, Micra, and Sunny.",
+  origin: "Nissan Motor Co. · Japan",
+},
+{
+  slug: "renault",
+  name: "Renault",
+  logo: "/brands/renault.png",
+  tagline: "Renault OE-equivalent parts. Compressors, condensers, evaporators, radiators, and fan assemblies for Kwid.",
+  origin: "Renault Group · France",
+},
+{
+  slug: "toyota",
+  name: "Toyota",
+  logo: "/brands/toyota.png",
+  tagline: "Toyota OE-equivalent parts. Evaporators, condensers, and compressors for Etios and global Toyota platforms.",
+  origin: "Toyota Motor Corporation · Japan",
+},
 ];
 
 /** Map slug → brand */
