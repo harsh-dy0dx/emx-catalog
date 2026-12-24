@@ -21,6 +21,7 @@ import { HONDA_PARTS } from "./brands/honda";
 import { NISSAN_PARTS } from "./brands/nissan";
 import { RENAULT_PARTS } from "./brands/renault";
 import { TOYOTA_PARTS } from "./brands/toyota";
+import { CHEMVIKAS_PARTS } from "./brands/chemvikas";
 
 export type PartCategory =
   | "AC Kit"
@@ -70,7 +71,8 @@ export type BrandName =
   | "Honda"
   | "Nissan"
   | "Renault"
-  | "Toyota";
+  | "Toyota"
+  | "ChemVikas";
 
 
 export interface Part {
@@ -1083,6 +1085,7 @@ export const CATALOG_PARTS: Part[] = [
   ...NISSAN_PARTS,
   ...RENAULT_PARTS,
   ...TOYOTA_PARTS,
+  ...CHEMVIKAS_PARTS,
 ];
 
 export const CATEGORIES: PartCategory[] = [
@@ -1136,4 +1139,5 @@ export const BRANDS_WITH_PARTS: BrandName[] = [
   "Nissan",
   "Renault",
   "Toyota",
+  "ChemVikas",
 ];
