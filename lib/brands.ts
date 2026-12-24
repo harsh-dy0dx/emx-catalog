@@ -201,6 +201,13 @@ export const BRANDS: Brand[] = [
   tagline: "Toyota OE-equivalent parts. Evaporators, condensers, and compressors for Etios and global Toyota platforms.",
   origin: "Toyota Motor Corporation · Japan",
 },
+{
+  slug: "chemvikas",
+  name: "ChemVikas",
+  logo: "/brands/chemvikas.png",
+  tagline: "AC maintenance chemicals. Coil Shine and C Shine coil cleaners, coil rinse, spray bottles, H D coating, and Butane LPG gas for car AC service.",
+  origin: "Chem Vikas · India",
+},
 ];
 
 /** Map slug → brand */
