@@ -124,6 +124,41 @@ export const BRANDS: Brand[] = [
   tagline: "Automotive AC components supplier. Compressors, evaporators, condensers, expansion valves, clutch assemblies, and control valves for multiple passenger and commercial vehicle platforms.",
   origin: "TACO · India",
 },
+{
+  slug: "pasio",
+  name: "Pasio",
+  logo: "/brands/pasio.png",
+  tagline: "Automotive fan and blower specialist. Axial condenser fans, radiator fan assemblies, blowers, and blower motors for cars, LCVs, buses, off-road machinery, and tractors.",
+  origin: "Pasio · India",
+},
+{
+  slug: "denso",
+  name: "Denso",
+  logo: "/brands/denso.png",
+  tagline: "Japanese OE supplier (DENSO Corporation). Premium compressors, condensers, evaporators, and expansion valves for Audi, Honda, Toyota, and global vehicle platforms.",
+  origin: "DENSO Corporation · Japan",
+},
+{
+  slug: "zilax",
+  name: "Zilax",
+  logo: "/brands/zilax.png",
+  tagline: "Automotive condensers and thermal components for premium European and global passenger vehicles.",
+  origin: "Zilax · India",
+},
+{
+  slug: "formula",
+  name: "Formula",
+  logo: "/brands/formula.png",
+  tagline: "Evaporators and condensers for European and global passenger vehicles.",
+  origin: "Formula · India",
+},
+{
+  slug: "paco",
+  name: "Paco",
+  logo: "/brands/paco.png",
+  tagline: "Condensers and evaporators for Asian, European, and global passenger vehicles.",
+  origin: "Paco · India",
+},
 ];
 
 /** Map slug → brand */
