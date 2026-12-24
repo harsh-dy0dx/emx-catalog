@@ -10,6 +10,11 @@ import { VALEO_PARTS } from "./brands/valeo";
 import { TCCI_PARTS } from "./brands/tcci";
 import { MGP_PARTS } from "./brands/mgp";
 import { TACO_PARTS } from "./brands/taco";
+import { PASIO_PARTS } from "./brands/pasio";
+import { DENSO_PARTS } from "./brands/denso";
+import { ZILAX_PARTS } from "./brands/zilax";
+import { FORMULA_PARTS } from "./brands/formula";
+import { PACO_PARTS } from "./brands/paco";
 
 export type PartCategory =
   | "AC Kit"
@@ -48,7 +53,12 @@ export type BrandName =
   | "TCCI"
   | "Valeo"
   | "MGP"
-  | "TACO";
+  | "TACO"
+  | "Pasio"
+  | "Denso"
+  | "Zilax"
+  | "Formula"
+  | "Paco";
 
 
 export interface Part {
@@ -1050,6 +1060,11 @@ export const CATALOG_PARTS: Part[] = [
   ...TCCI_PARTS,
   ...MGP_PARTS,
   ...TACO_PARTS,
+  ...PASIO_PARTS,
+  ...DENSO_PARTS,
+  ...ZILAX_PARTS,
+  ...FORMULA_PARTS,
+  ...PACO_PARTS,
 ];
 
 export const CATEGORIES: PartCategory[] = [
@@ -1092,4 +1107,9 @@ export const BRANDS_WITH_PARTS: BrandName[] = [
   "Valeo",
   "MGP",
   "TACO",
+  "Pasio",
+  "Denso",
+  "Zilax",
+  "Formula",
+  "Paco",
 ];
