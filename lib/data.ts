@@ -15,6 +15,12 @@ import { DENSO_PARTS } from "./brands/denso";
 import { ZILAX_PARTS } from "./brands/zilax";
 import { FORMULA_PARTS } from "./brands/formula";
 import { PACO_PARTS } from "./brands/paco";
+import { FORD_PARTS } from "./brands/ford";
+import { GM_PARTS } from "./brands/gm";
+import { HONDA_PARTS } from "./brands/honda";
+import { NISSAN_PARTS } from "./brands/nissan";
+import { RENAULT_PARTS } from "./brands/renault";
+import { TOYOTA_PARTS } from "./brands/toyota";
 
 export type PartCategory =
   | "AC Kit"
@@ -58,7 +64,13 @@ export type BrandName =
   | "Denso"
   | "Zilax"
   | "Formula"
-  | "Paco";
+  | "Paco"
+  | "Ford"
+  | "GM"
+  | "Honda"
+  | "Nissan"
+  | "Renault"
+  | "Toyota";
 
 
 export interface Part {
@@ -1065,6 +1077,12 @@ export const CATALOG_PARTS: Part[] = [
   ...ZILAX_PARTS,
   ...FORMULA_PARTS,
   ...PACO_PARTS,
+  ...FORD_PARTS,
+  ...GM_PARTS,
+  ...HONDA_PARTS,
+  ...NISSAN_PARTS,
+  ...RENAULT_PARTS,
+  ...TOYOTA_PARTS,
 ];
 
 export const CATEGORIES: PartCategory[] = [
@@ -1112,4 +1130,10 @@ export const BRANDS_WITH_PARTS: BrandName[] = [
   "Zilax",
   "Formula",
   "Paco",
+  "Ford",
+  "GM",
+  "Honda",
+  "Nissan",
+  "Renault",
+  "Toyota",
 ];
